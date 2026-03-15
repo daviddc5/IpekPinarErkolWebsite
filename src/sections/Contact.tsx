@@ -29,12 +29,12 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           viewport={{ once: false, margin: '-100px' }}
         >
-          <h2 className="font-display text-5xl md:text-6xl text-[#c0c0c0] mb-4">Get in Touch</h2>
-          <div className="h-1 w-16 bg-gradient-metallic mx-auto mb-6" />
-          <p className="text-lg text-[#c0c0c0]/70">Have questions? We'd love to hear from you</p>
+          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Get in Touch</h2>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#555' }}>Have questions? We'd love to hear from you</p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="contact-grid">
           {/* Contact Form */}
           <motion.form
             onSubmit={handleSubmit}
@@ -122,30 +122,6 @@ export default function Contact() {
                 </div>
               </motion.div>
             ))}
-
-            {/* Social Links */}
-            <motion.div
-              className="pt-8 border-t border-[#c0c0c0]/10"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              viewport={{ once: false }}
-            >
-              <p className="text-[#c0c0c0]/60 text-sm mb-4 uppercase tracking-widest">Follow Us</p>
-              <div className="flex gap-4">
-                {['Instagram', 'Twitter', 'Facebook', 'LinkedIn'].map((social) => (
-                  <motion.a
-                    key={social}
-                    href="#"
-                    className="w-10 h-10 rounded-lg border border-[#c0c0c0]/30 flex items-center justify-center text-[#c0c0c0]/60 hover:border-[#c0c0c0] hover:text-[#c0c0c0] hover:bg-[#c0c0c0]/10"
-                    whileHover={{ scale: 1.1 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    {social[0]}
-                  </motion.a>
-                ))}
-              </div>
-            </motion.div>
           </motion.div>
         </div>
       </div>
