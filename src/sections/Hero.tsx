@@ -18,14 +18,6 @@ export default function Hero() {
       <div className="orb orb-2" />
 
       <div className="container mx-auto px-4 z-10 text-center">
-        <div className="mb-8 fade-in">
-          <div className="inline-block mb-6">
-            <div className="spin-slow w-20 h-20 rounded-full border-2 border-[#999] flex items-center justify-center">
-              <span className="text-4xl">🎭</span>
-            </div>
-          </div>
-        </div>
-
         <h1
           className="font-display text-6xl md:text-8xl font-bold text-gradient mb-6 leading-tight fade-in delay-1"
         >
@@ -40,8 +32,8 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3">
-          <a href="#booking" className="btn-primary">Book a Session</a>
-          <button className="btn-secondary">Explore Services</button>
+          <a href="#booking" className="btn-primary" style={{ minWidth: '180px', textAlign: 'center' }}>Book a Session</a>
+          <a href="#services" className="btn-secondary" style={{ minWidth: '180px', textAlign: 'center' }}>Explore Services</a>
         </div>
 
         {/* Scroll indicator */}

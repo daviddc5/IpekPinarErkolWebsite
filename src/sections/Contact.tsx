@@ -105,7 +105,6 @@ export default function Contact() {
               { icon: '📍', title: 'Location', content: 'London, UK' },
               { icon: '📧', title: 'Email', content: 'stagevoicestudio@outlook.com' },
               { icon: '📩', title: 'Instagram', content: 'Send us a DM @stagevoicestudio' },
-              { icon: '⏰', title: 'Hours', content: 'Mon-Fri: 10am-8pm\nSat: 10am-6pm' },
             ].map((item, index) => (
               <motion.div
                 key={item.title}

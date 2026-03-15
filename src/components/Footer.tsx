@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
 
         <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: '2rem', textAlign: 'center', color: '#666', fontSize: '0.875rem' }}>
-          <p>&copy; {year} StageVoice Studio. All rights reserved.</p>
+          <p>&copy; {year} StageVoice Studio. All rights reserved. Website by David Diaz Clifton.</p>
         </div>
       </div>
     </motion.footer>
