@@ -37,7 +37,7 @@ export default function Contact() {
             href="https://instagram.com/stagevoicestudio"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-secondary"
+            className="btn-primary"
             style={{ width: '280px', textAlign: 'center', fontSize: '1.05rem', padding: '0.85rem 2.5rem' }}
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.97 }}

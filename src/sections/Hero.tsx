@@ -33,7 +33,7 @@ export default function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3">
           <a href="#booking" className="btn-primary" style={{ minWidth: '180px', textAlign: 'center' }}>Book a Session</a>
-          <a href="#services" className="btn-secondary" style={{ minWidth: '180px', textAlign: 'center' }}>Explore Services</a>
+          <a href="#services" className="btn-primary" style={{ minWidth: '180px', textAlign: 'center' }}>Explore Services</a>
         </div>
 
         {/* Scroll indicator */}
