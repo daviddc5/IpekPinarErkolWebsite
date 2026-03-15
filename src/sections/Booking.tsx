@@ -18,64 +18,38 @@ export default function Booking() {
           <p className="text-lg" style={{ color: '#555' }}>Choose a time that works for you — payments handled at checkout</p>
         </motion.div>
 
-        {/* Desktop: inline embed */}
         <motion.div
-          className="desktop-only"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: false, margin: '-100px' }}
-          style={{
-            borderRadius: '1rem',
-            overflow: 'hidden',
-            boxShadow: '0 20px 60px rgba(0,0,0,0.15)',
-            border: '1px solid rgba(0,0,0,0.1)',
-          }}
-        >
-          <iframe
-            src={CAL_URL}
-            title="Book a session"
-            style={{
-              display: 'block',
-              width: '100%',
-              height: '900px',
-              border: 'none',
-              overflow: 'hidden',
-            }}
-          />
-        </motion.div>
-
-        {/* Mobile: button to open Cal.com */}
-        <motion.div
-          className="mobile-only text-center"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: false }}
+          style={{ maxWidth: '520px', margin: '0 auto', textAlign: 'center' }}
         >
           <div style={{
-            background: 'linear-gradient(135deg, #b0b0b0, #a0a0a0)',
+            background: 'linear-gradient(135deg, #b8b8b8, #a8a8a8)',
             borderRadius: '1rem',
-            padding: '3rem 2rem',
-            boxShadow: '0 20px 60px rgba(0,0,0,0.2)',
-            border: '1px solid rgba(255,255,255,0.3)',
-            textAlign: 'center',
+            padding: '3.5rem 2.5rem',
+            boxShadow: '0 20px 60px rgba(0,0,0,0.15)',
+            border: '1px solid rgba(255,255,255,0.4)',
           }}>
-            <div style={{ height: '3px', background: 'linear-gradient(90deg, #1a3a4f, #3d2817, #c0c0c0)', borderRadius: '2px', marginBottom: '2rem' }} />
+            <div style={{ fontSize: '3.5rem', marginBottom: '1.25rem' }}>🗓️</div>
             <h3 className="font-display" style={{ fontSize: '2rem', color: '#1a1a1a', marginBottom: '0.75rem' }}>Ready to Book?</h3>
-            <p style={{ color: '#444', marginBottom: '2rem', fontSize: '1rem' }}>Choose your session, date and time.</p>
-            <a
+            <p style={{ color: '#444', marginBottom: '2rem', fontSize: '1rem', lineHeight: '1.6' }}>
+              Select your session type, pick a date and time, and complete payment — all in one place.
+            </p>
+            <motion.a
               href={CAL_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary"
-              style={{ display: 'inline-block' }}
+              style={{ display: 'inline-block', fontSize: '1.05rem', padding: '0.85rem 2.5rem' }}
+              whileHover={{ scale: 1.03 }}
+              whileTap={{ scale: 0.97 }}
             >
               Open Booking Calendar →
-            </a>
+            </motion.a>
           </div>
         </motion.div>
-
       </div>
     </section>
   )
