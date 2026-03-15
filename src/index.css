@@ -206,6 +206,70 @@ input::placeholder, textarea::placeholder {
   animation: float 3s ease-in-out infinite;
 }
 
+/* Hero CSS animations (replacing Framer Motion) */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0) translateX(-50%); }
+  50%      { transform: translateY(10px) translateX(-50%); }
+}
+
+@keyframes orbFloat1 {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(50px); }
+}
+
+@keyframes orbFloat2 {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-50px); }
+}
+
+.fade-in {
+  animation: fadeInUp 1s ease-out both;
+}
+.fade-in.delay-1 { animation-delay: 0.2s; }
+.fade-in.delay-2 { animation-delay: 0.4s; }
+.fade-in.delay-3 { animation-delay: 0.6s; }
+
+.spin-slow {
+  animation: spinSlow 20s linear infinite;
+}
+
+.bounce {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.orb {
+  position: absolute;
+  width: 24rem;
+  height: 24rem;
+  border-radius: 9999px;
+  filter: blur(48px);
+  pointer-events: none;
+}
+
+.orb-1 {
+  top: 0;
+  left: 25%;
+  background: rgba(26, 58, 79, 0.1);
+  animation: orbFloat1 8s ease-in-out infinite;
+}
+
+.orb-2 {
+  bottom: 0;
+  right: 25%;
+  background: rgba(61, 40, 23, 0.1);
+  animation: orbFloat2 10s ease-in-out infinite;
+}
+
 a {
   color: var(--silver);
   text-decoration: none;

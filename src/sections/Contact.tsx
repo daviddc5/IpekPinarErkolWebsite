@@ -52,6 +52,7 @@ export default function Contact() {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="Your name"
+                autoComplete="name"
                 required
               />
             </div>
@@ -64,6 +65,7 @@ export default function Contact() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="your@email.com"
+                autoComplete="email"
                 required
               />
             </div>

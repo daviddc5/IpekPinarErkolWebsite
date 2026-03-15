@@ -9,7 +9,7 @@ import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen overflow-hidden" style={{ backgroundColor: '#c0c0c0', color: '#1a1a1a' }}>
+    <div className="min-h-screen" style={{ backgroundColor: '#c0c0c0', color: '#1a1a1a' }}>
       <Navbar />
       <main className="pt-16">
         <Hero />
