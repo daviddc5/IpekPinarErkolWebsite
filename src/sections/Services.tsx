@@ -7,22 +7,22 @@ export default function Services() {
   const services = [
     {
       title: 'Singing Lessons',
-      description: 'Professional vocal coaching for all levels and genres.',
-      price: '£50/hr',
+      description: 'Professional vocal coaching for all levels and genres, with a focus on technique and artistry.',
+      price: '£30/hr',
       emoji: '🎤',
-      features: ['Technique Development', 'Repertoire Building', 'Performance Coaching', 'Recording Sessions'],
+      features: ['Vocal Technique', 'Repertoire Building', 'Breath & Support', 'Performance Coaching'],
     },
     {
-      title: 'Acting Lessons',
-      description: 'Master scene work, character development, and audition preparation.',
-      price: '£50/hr',
+      title: 'Acting Coaching',
+      description: 'Develop your craft through scene work, character building and acting through song.',
+      price: '£30/hr',
       emoji: '🎭',
-      features: ['Scene Study', 'Monologue Work', 'Audition Prep', 'Character Development'],
+      features: ['Acting Through Song', 'Scene Study', 'Monologue Work', 'Character Development'],
     },
     {
-      title: 'Headshot Photography',
-      description: 'Professional headshots tailored for actors and performers.',
-      price: '£150/session',
+      title: 'Acting Headshots',
+      description: 'Professional headshots tailored for actors and performers, shot and edited to industry standard.',
+      price: '£40/hr',
       emoji: '📸',
       features: ['Professional Lighting', 'Multiple Looks', 'Digital Retouching', 'Fast Turnaround'],
     },
@@ -40,7 +40,7 @@ export default function Services() {
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Our Services</h2>
           <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>Premium performing arts training and photography</p>
+          <p className="text-lg" style={{ color: '#555' }}>Professional performing arts training tailored to your goals</p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8">

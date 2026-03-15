@@ -19,7 +19,7 @@ export default function Footer() {
               <div className="font-display" style={{ fontSize: '1.5rem', background: 'linear-gradient(135deg, #1a1a1a 0%, #1a3a4f 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>StageVoice</div>
               <div style={{ fontSize: '0.7rem', color: '#1a3a4f', letterSpacing: '0.2em' }}>STUDIO</div>
             </div>
-            <p style={{ color: '#444', fontSize: '0.875rem' }}>Premium performing arts training in London.</p>
+            <p style={{ color: '#444', fontSize: '0.875rem' }}>Vocal technique, acting and conservatoire audition preparation in London.</p>
           </div>
 
           {/* Services */}
@@ -27,8 +27,8 @@ export default function Footer() {
             <h4 style={{ fontWeight: 600, color: '#1a1a1a', marginBottom: '1rem', textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>Services</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.875rem', color: '#444' }}>
               <li><a href="#services" style={{ color: '#444' }}>Singing Lessons</a></li>
-              <li><a href="#services" style={{ color: '#444' }}>Acting Lessons</a></li>
-              <li><a href="#services" style={{ color: '#444' }}>Headshots</a></li>
+              <li><a href="#services" style={{ color: '#444' }}>Acting Coaching</a></li>
+              <li><a href="#services" style={{ color: '#444' }}>Acting Headshots</a></li>
             </ul>
           </div>
 
@@ -36,8 +36,8 @@ export default function Footer() {
           <div>
             <h4 style={{ fontWeight: 600, color: '#1a1a1a', marginBottom: '1rem', textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>Contact</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.875rem', color: '#444' }}>
-              <li>hello@stagevoice.studio</li>
-              <li>+44 (0)20 1234 5678</li>
+              <li>stagevoicestudio@outlook.com</li>
+              <li>@stagevoice.studio</li>
               <li>London, UK</li>
             </ul>
           </div>

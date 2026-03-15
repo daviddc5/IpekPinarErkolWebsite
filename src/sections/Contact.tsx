@@ -31,7 +31,7 @@ export default function Contact() {
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Get in Touch</h2>
           <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>Have questions? We'd love to hear from you</p>
+          <p className="text-lg" style={{ color: '#555' }}>For lesson enquiries and availability, reach out below</p>
         </motion.div>
 
         <div className="contact-grid">
@@ -103,8 +103,8 @@ export default function Contact() {
           >
             {[
               { icon: '📍', title: 'Location', content: 'London, UK' },
-              { icon: '📧', title: 'Email', content: 'hello@stagevoice.studio' },
-              { icon: '📱', title: 'Phone', content: '+44 (0)20 1234 5678' },
+              { icon: '📧', title: 'Email', content: 'stagevoicestudio@outlook.com' },
+              { icon: '📩', title: 'Instagram', content: 'Send us a DM @stagevoice.studio' },
               { icon: '⏰', title: 'Hours', content: 'Mon-Fri: 10am-8pm\nSat: 10am-6pm' },
             ].map((item, index) => (
               <motion.div

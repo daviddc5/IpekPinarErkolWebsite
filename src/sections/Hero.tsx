@@ -36,7 +36,7 @@ export default function Hero() {
           className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto fade-in delay-2"
           style={{ color: '#555' }}
         >
-          Premium performing arts training for singers, actors, and performers
+          Vocal technique, acting performance and conservatoire audition preparation — London
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3">

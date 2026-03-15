@@ -3,16 +3,16 @@ import { motion } from 'framer-motion'
 export default function About() {
   const team = [
     {
-      name: 'Alex Morgan',
-      role: 'Vocal Coach',
-      bio: '15+ years of professional vocal training. Former West End performer with expertise in classical, contemporary, and musical theatre vocals.',
+      name: 'Ipek Pinar Erkol',
+      role: 'Performer & Vocal Coach',
+      bio: 'London-based performer currently completing her BA in Musical Theatre at Goldsmiths University of London, where she has performed in productions including Avenue Q as Lucy. Ipek has undertaken opera training at Istanbul State Conservatory and completed Intensive Dance Training with Runway House. Her performance experience includes cabaret productions, a featured singing appearance at Istanbul Youth Biennale, and screen work as a supporting artist in the film A Year In London.',
       emoji: '🎤',
     },
     {
-      name: 'Jordan Blake',
-      role: 'Acting Coach & Photographer',
-      bio: 'Award-winning director and headshot photographer. Specializes in actor development and professional headshot photography.',
-      emoji: '📸',
+      name: 'Parnian Tassaodi',
+      role: 'Performer & Singing Teacher',
+      bio: 'London-based performer and singing teacher finishing her BA in Musical Theatre at Goldsmiths University of London. She has performed in chamber choirs, solo concerts, cabaret shows and university productions including Fame and Avenue Q. Alongside performing, Parnian is passionate about teaching and has experience working with students of all ages and levels, building confidence and technique. She also mentors students aspiring to attend drama schools.',
+      emoji: '🎵',
     },
   ]
 
@@ -26,9 +26,9 @@ export default function About() {
           transition={{ duration: 0.8 }}
           viewport={{ once: false, margin: '-100px' }}
         >
-          <h2 className="font-display text-5xl md:text-6xl text-[#c0c0c0] mb-4">About Us</h2>
-          <div className="h-1 w-16 bg-gradient-metallic mx-auto mb-6" />
-          <p className="text-lg text-[#c0c0c0]/70">Two dedicated artists committed to nurturing the next generation</p>
+          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Meet the Team</h2>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#555' }}>Two dedicated artists committed to nurturing the next generation of performers</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-12">
@@ -41,15 +41,36 @@ export default function About() {
               viewport={{ once: false, margin: '-100px' }}
               whileHover={{ y: -5 }}
             >
-              <div className="bg-gradient-to-br from-[#c0c0c0]/10 to-[#3d2817]/10 p-8 rounded-xl border border-[#c0c0c0]/20 h-full backdrop-blur hover:border-[#c0c0c0]/50 transition glow-hover">
+              <div style={{
+                background: 'linear-gradient(135deg, #b8b8b8, #a8a8a8)',
+                padding: '2.5rem',
+                borderRadius: '0.75rem',
+                border: '1px solid rgba(255,255,255,0.4)',
+                height: '100%',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
+              }}>
                 <div className="text-5xl mb-6">{member.emoji}</div>
-                <h3 className="font-display text-3xl text-[#c0c0c0] mb-2">{member.name}</h3>
-                <p className="text-[#1a3a4f] font-semibold mb-4">{member.role}</p>
-                <p className="text-[#c0c0c0]/70">{member.bio}</p>
+                <h3 className="font-display text-3xl mb-2" style={{ color: '#1a1a1a' }}>{member.name}</h3>
+                <p className="font-semibold mb-4" style={{ color: '#1a3a4f' }}>{member.role}</p>
+                <p style={{ color: '#333', lineHeight: '1.7' }}>{member.bio}</p>
               </div>
             </motion.div>
           ))}
         </div>
+
+        {/* Studio description */}
+        <motion.div
+          className="text-center"
+          style={{ marginTop: '4rem', maxWidth: '700px', marginLeft: 'auto', marginRight: 'auto' }}
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: false, margin: '-100px' }}
+        >
+          <p style={{ color: '#444', fontSize: '1.05rem', lineHeight: '1.8' }}>
+            StageVoice Studio offers professional training tailored to all levels in vocal technique, acting performance and conservatoire audition preparation. Our lessons focus on building strong vocal foundations, artistic interpretation and confident stage presence.
+          </p>
+        </motion.div>
       </div>
     </section>
   )
