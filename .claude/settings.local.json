@@ -8,7 +8,9 @@
       "Bash(npx tailwindcss:*)",
       "Bash(npm run:*)",
       "Bash(pkill -f \"vite\")",
-      "Bash(npm ls:*)"
+      "Bash(npm ls:*)",
+      "Read(//Users/daviddiazclifton/Downloads/**)",
+      "Read(//Users/daviddiazclifton/Desktop/**)"
     ]
   }
 }

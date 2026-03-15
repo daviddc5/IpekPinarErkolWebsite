@@ -6,13 +6,13 @@ export default function About() {
       name: 'Ipek Pinar Erkol',
       role: 'Performer & Vocal Coach',
       bio: 'London-based performer currently completing her BA in Musical Theatre at Goldsmiths University of London, where she has performed in productions including Avenue Q as Lucy. Ipek has undertaken opera training at Istanbul State Conservatory and completed Intensive Dance Training with Runway House. Her performance experience includes cabaret productions, a featured singing appearance at Istanbul Youth Biennale, and screen work as a supporting artist in the film A Year In London.',
-      emoji: '🎤',
+      photo: '/ipek.jpg',
     },
     {
       name: 'Parnian Tassaodi',
       role: 'Performer & Singing Teacher',
       bio: 'London-based performer and singing teacher finishing her BA in Musical Theatre at Goldsmiths University of London. She has performed in chamber choirs, solo concerts, cabaret shows and university productions including Fame and Avenue Q. Alongside performing, Parnian is passionate about teaching and has experience working with students of all ages and levels, building confidence and technique. She also mentors students aspiring to attend drama schools.',
-      emoji: '🎵',
+      photo: '/parnian.jpg',
     },
   ]
 
@@ -49,7 +49,11 @@ export default function About() {
                 height: '100%',
                 boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
               }}>
-                <div className="text-5xl mb-6">{member.emoji}</div>
+                <img
+                  src={member.photo}
+                  alt={member.name}
+                  className="team-photo"
+                />
                 <h3 className="font-display text-3xl mb-2" style={{ color: '#1a1a1a' }}>{member.name}</h3>
                 <p className="font-semibold mb-4" style={{ color: '#1a3a4f' }}>{member.role}</p>
                 <p style={{ color: '#333', lineHeight: '1.7' }}>{member.bio}</p>

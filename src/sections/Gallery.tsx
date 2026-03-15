@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 
 // Replace with your Instagram username
-const INSTAGRAM_USERNAME = 'stagevoice.studio'
+const INSTAGRAM_USERNAME = 'stagevoicestudio'
 
 export default function Gallery() {
   return (

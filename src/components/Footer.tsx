@@ -37,7 +37,7 @@ export default function Footer() {
             <h4 style={{ fontWeight: 600, color: '#1a1a1a', marginBottom: '1rem', textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>Contact</h4>
             <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.875rem', color: '#444' }}>
               <li>stagevoicestudio@outlook.com</li>
-              <li>@stagevoice.studio</li>
+              <li>@stagevoicestudio</li>
               <li>London, UK</li>
             </ul>
           </div>
