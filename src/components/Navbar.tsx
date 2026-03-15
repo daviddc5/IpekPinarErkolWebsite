@@ -1,8 +1,15 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > window.innerHeight * 0.8)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   const navLinks = [
     { label: 'About', href: '#about' },
@@ -14,8 +21,13 @@ export default function Navbar() {
 
   return (
     <motion.nav
-      className="fixed top-0 w-full backdrop-blur-md z-50 border-b border-[#999]"
-      style={{ backgroundColor: 'rgba(192, 192, 192, 0.98)' }}
+      className="fixed top-0 w-full z-50"
+      style={{
+        backgroundColor: scrolled ? 'rgba(192, 192, 192, 0.98)' : 'rgba(0,0,0,0.15)',
+        backdropFilter: 'blur(8px)',
+        borderBottom: scrolled ? '1px solid rgba(153,153,153,0.4)' : '1px solid rgba(255,255,255,0.1)',
+        transition: 'background-color 0.4s ease',
+      }}
       initial={{ opacity: 0, y: -50 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
@@ -27,8 +39,8 @@ export default function Navbar() {
             className="flex flex-col cursor-pointer"
             whileHover={{ scale: 1.05 }}
           >
-            <span className="font-display text-2xl text-gradient">StageVoice</span>
-            <span className="text-xs text-[#1a3a4f] tracking-widest">STUDIO</span>
+            <span className="font-display text-2xl" style={{ color: scrolled ? '#1a1a1a' : '#fff' }}>StageVoice</span>
+            <span className="text-xs tracking-widest" style={{ color: scrolled ? '#1a3a4f' : 'rgba(255,255,255,0.7)' }}>STUDIO</span>
           </motion.div>
 
           {/* Desktop Nav */}
@@ -37,8 +49,9 @@ export default function Navbar() {
               <motion.a
                 key={link.label}
                 href={link.href}
-                className="px-4 py-2 text-[#c0c0c0]/80 hover:text-[#c0c0c0] text-sm uppercase tracking-widest"
-                whileHover={{ scale: 1.1, color: '#c0c0c0' }}
+                className="px-4 py-2 text-sm uppercase tracking-widest"
+                style={{ color: scrolled ? 'rgba(26,26,26,0.8)' : 'rgba(26,26,26,0.7)' }}
+                whileHover={{ scale: 1.1 }}
               >
                 {link.label}
               </motion.a>
@@ -57,7 +70,8 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <motion.button
-            className="md:hidden text-[#c0c0c0]"
+            className="md:hidden"
+            style={{ color: '#1a1a1a' }}
             onClick={() => setIsOpen(!isOpen)}
             whileTap={{ scale: 0.9 }}
           >
@@ -70,7 +84,8 @@ export default function Navbar() {
         {/* Mobile Menu */}
         {isOpen && (
           <motion.div
-            className="md:hidden border-t border-[#c0c0c0]/10"
+            className="md:hidden border-t border-[#c0c0c0]/20"
+            style={{ backgroundColor: 'rgba(192,192,192,0.98)', backdropFilter: 'blur(12px)' }}
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
@@ -80,13 +95,14 @@ export default function Navbar() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="block px-4 py-2 text-[#c0c0c0]/80 hover:text-[#c0c0c0] text-sm uppercase"
+                  className="block px-4 py-2 text-sm uppercase"
+                  style={{ color: '#1a1a1a' }}
                   onClick={() => setIsOpen(false)}
                 >
                   {link.label}
                 </a>
               ))}
-              <button className="btn-primary w-full mt-4">Book Session</button>
+              <a href="#booking" className="btn-primary w-full mt-4 text-center block">Book Session</a>
             </div>
           </motion.div>
         )}
