@@ -77,13 +77,14 @@ export default function Services() {
 
                 <div className="flex justify-between items-end">
                   <span className="text-[#1a3a4f] font-semibold text-lg">{service.price}</span>
-                  <motion.button
+                  <motion.a
+                    href="#booking"
                     className="px-4 py-2 text-sm border border-[#c0c0c0]/50 text-[#c0c0c0] rounded-lg hover:bg-[#c0c0c0]/10"
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
                   >
                     Book →
-                  </motion.button>
+                  </motion.a>
                 </div>
               </div>
             </motion.div>

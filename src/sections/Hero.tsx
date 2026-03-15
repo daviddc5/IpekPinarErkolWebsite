@@ -40,7 +40,7 @@ export default function Hero() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3">
-          <button className="btn-primary">Book a Session</button>
+          <a href="#booking" className="btn-primary">Book a Session</a>
           <button className="btn-secondary">Explore Services</button>
         </div>
 

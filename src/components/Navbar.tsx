@@ -46,13 +46,14 @@ export default function Navbar() {
           </div>
 
           {/* CTA Button */}
-          <motion.button
+          <motion.a
+            href="#booking"
             className="btn-primary hidden sm:block"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             Book Session
-          </motion.button>
+          </motion.a>
 
           {/* Mobile Menu Button */}
           <motion.button
