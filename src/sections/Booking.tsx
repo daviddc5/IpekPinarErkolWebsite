@@ -73,20 +73,9 @@ export default function Booking() {
             >
               Open Booking Calendar →
             </a>
-            <p style={{ color: '#777', fontSize: '0.75rem', marginTop: '1.25rem', letterSpacing: '0.05em' }}>🔒 SECURE PAYMENT VIA STRIPE</p>
           </div>
         </motion.div>
 
-        <motion.p
-          className="text-center mt-6 text-sm"
-          style={{ color: '#888' }}
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          viewport={{ once: false }}
-        >
-          Payments processed securely via Stripe
-        </motion.p>
       </div>
     </section>
   )

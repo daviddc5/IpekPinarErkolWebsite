@@ -5,51 +5,45 @@ export default function Footer() {
 
   return (
     <motion.footer
-      className="border-t border-[#c0c0c0]/10 py-12"
-      style={{ backgroundColor: '#a9a9a9' }}
+      className="border-t"
+      style={{ backgroundColor: '#a9a9a9', borderColor: 'rgba(0,0,0,0.1)', paddingTop: '3rem', paddingBottom: '3rem' }}
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       transition={{ duration: 0.6 }}
     >
       <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+          {/* Logo — matches Navbar */}
           <div>
-            <h3 className="font-display text-2xl text-gradient mb-4">StageVoice</h3>
-            <p className="text-[#c0c0c0]/60 text-sm">Premium performing arts training in London.</p>
+            <div style={{ marginBottom: '1rem' }}>
+              <div className="font-display" style={{ fontSize: '1.5rem', background: 'linear-gradient(135deg, #1a1a1a 0%, #1a3a4f 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>StageVoice</div>
+              <div style={{ fontSize: '0.7rem', color: '#1a3a4f', letterSpacing: '0.2em' }}>STUDIO</div>
+            </div>
+            <p style={{ color: '#444', fontSize: '0.875rem' }}>Premium performing arts training in London.</p>
           </div>
+
+          {/* Services */}
           <div>
-            <h4 className="font-semibold text-[#c0c0c0] mb-4 uppercase text-sm tracking-wider">Services</h4>
-            <ul className="space-y-2 text-sm text-[#c0c0c0]/60">
-              <li><a href="#services" className="hover:text-[#c0c0c0]">Singing Lessons</a></li>
-              <li><a href="#services" className="hover:text-[#c0c0c0]">Acting Lessons</a></li>
-              <li><a href="#services" className="hover:text-[#c0c0c0]">Headshots</a></li>
+            <h4 style={{ fontWeight: 600, color: '#1a1a1a', marginBottom: '1rem', textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>Services</h4>
+            <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.875rem', color: '#444' }}>
+              <li><a href="#services" style={{ color: '#444' }}>Singing Lessons</a></li>
+              <li><a href="#services" style={{ color: '#444' }}>Acting Lessons</a></li>
+              <li><a href="#services" style={{ color: '#444' }}>Headshots</a></li>
             </ul>
           </div>
+
+          {/* Contact */}
           <div>
-            <h4 className="font-semibold text-[#c0c0c0] mb-4 uppercase text-sm tracking-wider">Contact</h4>
-            <ul className="space-y-2 text-sm text-[#c0c0c0]/60">
+            <h4 style={{ fontWeight: 600, color: '#1a1a1a', marginBottom: '1rem', textTransform: 'uppercase', fontSize: '0.875rem', letterSpacing: '0.05em' }}>Contact</h4>
+            <ul style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.875rem', color: '#444' }}>
               <li>hello@stagevoice.studio</li>
               <li>+44 (0)20 1234 5678</li>
               <li>London, UK</li>
             </ul>
           </div>
-          <div>
-            <h4 className="font-semibold text-[#c0c0c0] mb-4 uppercase text-sm tracking-wider">Follow</h4>
-            <div className="flex gap-3">
-              {['Instagram', 'Twitter', 'LinkedIn'].map((social) => (
-                <motion.a
-                  key={social}
-                  href="#"
-                  className="w-8 h-8 rounded-full border border-[#c0c0c0]/30 flex items-center justify-center text-xs font-bold hover:border-[#c0c0c0] hover:text-[#c0c0c0]"
-                  whileHover={{ scale: 1.1 }}
-                >
-                  {social[0]}
-                </motion.a>
-              ))}
-            </div>
-          </div>
         </div>
-        <div className="border-t border-[#c0c0c0]/10 pt-8 text-center text-[#c0c0c0]/40 text-sm">
+
+        <div style={{ borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: '2rem', textAlign: 'center', color: '#666', fontSize: '0.875rem' }}>
           <p>&copy; {year} StageVoice Studio. All rights reserved.</p>
         </div>
       </div>

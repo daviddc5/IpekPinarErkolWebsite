@@ -1,17 +1,11 @@
 import { motion } from 'framer-motion'
 
-export default function Gallery() {
-  const items = [
-    { id: 1, title: 'Headshot Session', type: 'photo', emoji: '📸' },
-    { id: 2, title: 'Studio Performance', type: 'video', emoji: '🎬' },
-    { id: 3, title: 'Acting Workshop', type: 'photo', emoji: '📸' },
-    { id: 4, title: 'Vocal Training', type: 'photo', emoji: '📸' },
-    { id: 5, title: 'Showcase Performance', type: 'video', emoji: '🎬' },
-    { id: 6, title: 'Professional Headshot', type: 'photo', emoji: '📸' },
-  ]
+// Replace with your Instagram username
+const INSTAGRAM_USERNAME = 'stagevoice.studio'
 
+export default function Gallery() {
   return (
-    <section id="gallery" className="section" style={{ background: 'linear-gradient(to bottom, #c0c0c0, rgba(26, 58, 79, 0.08), #c0c0c0)' }}>
+    <section id="gallery" className="section" style={{ background: 'linear-gradient(to bottom, #c0c0c0, #d9d9d9)' }}>
       <div className="container">
         <motion.div
           className="text-center mb-16"
@@ -20,49 +14,42 @@ export default function Gallery() {
           transition={{ duration: 0.8 }}
           viewport={{ once: false, margin: '-100px' }}
         >
-          <h2 className="font-display text-5xl md:text-6xl text-[#c0c0c0] mb-4">Gallery</h2>
-          <div className="h-1 w-16 bg-gradient-metallic mx-auto mb-6" />
-          <p className="text-lg text-[#c0c0c0]/70">Showcasing our clients' talent and growth</p>
+          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Follow Our Journey</h2>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#555' }}>See our latest sessions, performances and behind the scenes</p>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {items.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.6, delay: index * 0.08 }}
-              viewport={{ once: false, margin: '-100px' }}
-              whileHover={{ scale: 1.05 }}
-            >
-              <div className="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-[#c0c0c0]/10 to-[#3d2817]/10 border border-[#c0c0c0]/20 group cursor-pointer">
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center">
-                  <motion.div
-                    className="text-5xl mb-4"
-                    animate={{ scale: [1, 1.1, 1] }}
-                    transition={{ duration: 2, repeat: Infinity }}
-                  >
-                    {item.emoji}
-                  </motion.div>
-                  <p className="text-[#c0c0c0] font-semibold text-center px-4">{item.title}</p>
-                </div>
-                <div className="absolute top-4 right-4 text-xs text-[#c0c0c0]/60 uppercase">
-                  {item.type}
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-
         <motion.div
-          className="flex justify-center mt-12"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.5 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
           viewport={{ once: false, margin: '-100px' }}
+          style={{ textAlign: 'center' }}
         >
-          <button className="btn-secondary">View Full Portfolio</button>
+          {/* Instagram embed placeholder — replace with your actual Instagram embed or widget */}
+          <div style={{
+            background: 'linear-gradient(135deg, #b0b0b0, #a0a0a0)',
+            borderRadius: '1rem',
+            padding: '3rem 2rem',
+            boxShadow: '0 20px 60px rgba(0,0,0,0.15)',
+            border: '1px solid rgba(255,255,255,0.3)',
+          }}>
+            <div style={{ height: '3px', background: 'linear-gradient(90deg, #1a3a4f, #3d2817, #c0c0c0)', borderRadius: '2px', marginBottom: '2rem' }} />
+            <div style={{ fontSize: '3rem', marginBottom: '1rem' }}>📷</div>
+            <h3 className="font-display" style={{ fontSize: '1.75rem', color: '#1a1a1a', marginBottom: '0.5rem' }}>
+              @{INSTAGRAM_USERNAME}
+            </h3>
+            <p style={{ color: '#444', marginBottom: '2rem' }}>Follow us on Instagram for the latest updates</p>
+            <a
+              href={`https://instagram.com/${INSTAGRAM_USERNAME}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+              style={{ display: 'inline-block' }}
+            >
+              View on Instagram →
+            </a>
+          </div>
         </motion.div>
       </div>
     </section>

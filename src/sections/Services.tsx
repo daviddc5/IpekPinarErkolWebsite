@@ -38,9 +38,9 @@ export default function Services() {
           transition={{ duration: 0.8 }}
           viewport={{ once: false, margin: '-100px' }}
         >
-          <h2 className="font-display text-5xl md:text-6xl text-[#c0c0c0] mb-4">Our Services</h2>
-          <div className="h-1 w-16 bg-gradient-metallic mx-auto mb-6" />
-          <p className="text-lg text-[#c0c0c0]/70">Premium performing arts training and photography</p>
+          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Our Services</h2>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#555' }}>Premium performing arts training and photography</p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -55,32 +55,39 @@ export default function Services() {
               onMouseLeave={() => setHoveredIndex(null)}
               whileHover={{ y: -10 }}
             >
-              <div className="bg-gradient-to-br from-[#c0c0c0]/10 to-[#1a3a4f]/10 p-8 rounded-xl border border-[#c0c0c0]/20 h-full backdrop-blur hover:border-[#c0c0c0]/50 transition glow-hover group">
-                <div className="text-6xl mb-6 group-hover:scale-125 transition">{service.emoji}</div>
-                <h3 className="font-display text-2xl text-[#c0c0c0] mb-3">{service.title}</h3>
-                <p className="text-[#c0c0c0]/70 mb-6">{service.description}</p>
+              <div style={{
+                background: 'linear-gradient(135deg, #b8b8b8, #a8a8a8)',
+                padding: '2rem',
+                borderRadius: '0.75rem',
+                border: '1px solid rgba(255,255,255,0.4)',
+                height: '100%',
+                boxShadow: '0 10px 30px rgba(0,0,0,0.1)',
+              }} className="group">
+                <div className="text-6xl mb-6">{service.emoji}</div>
+                <h3 className="font-display text-2xl mb-3" style={{ color: '#1a1a1a' }}>{service.title}</h3>
+                <p className="mb-6" style={{ color: '#444' }}>{service.description}</p>
 
                 {hoveredIndex === index && (
                   <motion.ul
-                    className="space-y-2 mb-6 text-sm text-[#c0c0c0]/60"
+                    style={{ marginBottom: '1.5rem' }}
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
                   >
                     {service.features.map((feature) => (
-                      <li key={feature} className="flex items-center gap-2">
-                        <span className="text-[#1a3a4f]">✓</span>
+                      <li key={feature} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.875rem', color: '#333', marginBottom: '0.5rem' }}>
+                        <span style={{ color: '#1a3a4f', fontWeight: 700 }}>✓</span>
                         {feature}
                       </li>
                     ))}
                   </motion.ul>
                 )}
 
-                <div className="flex justify-between items-end">
-                  <span className="text-[#1a3a4f] font-semibold text-lg">{service.price}</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
+                  <span style={{ color: '#1a3a4f', fontWeight: 700, fontSize: '1.125rem' }}>{service.price}</span>
                   <motion.a
                     href="#booking"
-                    className="px-4 py-2 text-sm border border-[#c0c0c0]/50 text-[#c0c0c0] rounded-lg hover:bg-[#c0c0c0]/10"
-                    whileHover={{ scale: 1.05 }}
+                    style={{ padding: '0.5rem 1rem', fontSize: '0.875rem', border: '1px solid #1a1a1a', color: '#1a1a1a', borderRadius: '0.5rem' }}
+                    whileHover={{ scale: 1.05, backgroundColor: 'rgba(0,0,0,0.05)' }}
                     whileTap={{ scale: 0.95 }}
                   >
                     Book →
@@ -91,21 +98,6 @@ export default function Services() {
           ))}
         </div>
 
-        {/* Stripe Payment Info */}
-        <motion.div
-          className="mt-16 p-8 bg-[#c0c0c0]/5 border border-[#c0c0c0]/20 rounded-xl text-center"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          viewport={{ once: false, margin: '-100px' }}
-        >
-          <p className="text-[#c0c0c0]/70 mb-4">Secure payments powered by</p>
-          <div className="flex justify-center items-center gap-2">
-            <span className="font-semibold text-[#c0c0c0]">Stripe</span>
-            <span className="text-[#c0c0c0]/50">|</span>
-            <span className="text-sm text-[#c0c0c0]/50">100% secure transactions</span>
-          </div>
-        </motion.div>
       </div>
     </section>
   )

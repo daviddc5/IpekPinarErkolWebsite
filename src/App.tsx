@@ -15,8 +15,8 @@ function App() {
         <Hero />
         <About />
         <Services />
-        <Gallery />
         <Booking />
+        <Gallery />
         <Contact />
       </main>
       <Footer />
