@@ -12,8 +12,8 @@ export default function Contact() {
           viewport={{ once: false, margin: '-100px' }}
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Get in Touch</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>For lesson enquiries and availability, reach out below</p>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#3a3a3a' }}>For lesson enquiries and availability, reach out below</p>
         </motion.div>
 
         <motion.div
@@ -45,7 +45,7 @@ export default function Contact() {
             📩 DM us on Instagram
           </motion.a>
 
-          <p style={{ color: '#777', fontSize: '0.9rem', marginTop: '0.5rem' }}>📍 London, UK</p>
+          <p style={{ color: '#555', fontSize: '0.9rem', marginTop: '0.5rem' }}>📍 London, UK</p>
         </motion.div>
       </div>
     </section>

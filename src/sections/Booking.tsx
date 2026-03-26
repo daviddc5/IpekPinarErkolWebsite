@@ -14,8 +14,8 @@ export default function Booking() {
           viewport={{ once: false, margin: '-100px' }}
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Book a Session</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>Choose a time that works for you — payments handled at checkout</p>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#3a3a3a' }}>Choose a time that works for you — payments handled at checkout</p>
         </motion.div>
 
         <motion.div

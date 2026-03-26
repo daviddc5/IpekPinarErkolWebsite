@@ -26,7 +26,7 @@ export default function Hero() {
 
         <p
           className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto fade-in delay-2"
-          style={{ color: '#555' }}
+          style={{ color: '#3a3a3a' }}
         >
           Vocal technique, acting performance and conservatoire audition preparation — London
         </p>

@@ -259,14 +259,14 @@ input::placeholder, textarea::placeholder {
 .orb-1 {
   top: 0;
   left: 25%;
-  background: rgba(26, 58, 79, 0.1);
+  background: rgba(0, 0, 0, 0.06);
   animation: orbFloat1 8s ease-in-out infinite;
 }
 
 .orb-2 {
   bottom: 0;
   right: 25%;
-  background: rgba(61, 40, 23, 0.1);
+  background: rgba(0, 0, 0, 0.04);
   animation: orbFloat2 10s ease-in-out infinite;
 }
 

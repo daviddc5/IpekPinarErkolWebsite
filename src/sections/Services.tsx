@@ -1,9 +1,6 @@
 import { motion } from 'framer-motion'
-import { useState } from 'react'
 
 export default function Services() {
-  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null)
-
   const services = [
     {
       title: 'Singing Lessons',
@@ -39,8 +36,8 @@ export default function Services() {
           viewport={{ once: false, margin: '-100px' }}
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Our Services</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>Professional performing arts training tailored to your goals</p>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#3a3a3a' }}>Professional performing arts training tailored to your goals</p>
         </motion.div>
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -51,8 +48,6 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: index * 0.1 }}
               viewport={{ once: false, margin: '-100px' }}
-              onMouseEnter={() => setHoveredIndex(index)}
-              onMouseLeave={() => setHoveredIndex(null)}
               whileHover={{ y: -10 }}
             >
               <div style={{
@@ -67,20 +62,14 @@ export default function Services() {
                 <h3 className="font-display text-2xl mb-3" style={{ color: '#1a1a1a' }}>{service.title}</h3>
                 <p className="mb-6" style={{ color: '#444' }}>{service.description}</p>
 
-                {hoveredIndex === index && (
-                  <motion.ul
-                    style={{ marginBottom: '1.5rem' }}
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                  >
-                    {service.features.map((feature) => (
-                      <li key={feature} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.875rem', color: '#333', marginBottom: '0.5rem' }}>
-                        <span style={{ color: '#1a3a4f', fontWeight: 700 }}>✓</span>
-                        {feature}
-                      </li>
-                    ))}
-                  </motion.ul>
-                )}
+                <ul style={{ marginBottom: '1.5rem', borderTop: '1px solid rgba(0,0,0,0.1)', paddingTop: '1rem' }}>
+                  {service.features.map((feature) => (
+                    <li key={feature} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontSize: '0.875rem', color: '#333', marginBottom: '0.5rem' }}>
+                      <span style={{ color: '#1a3a4f', fontWeight: 700 }}>✓</span>
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
 
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end' }}>
                   <span style={{ color: '#1a3a4f', fontWeight: 700, fontSize: '1.125rem' }}>{service.price}</span>

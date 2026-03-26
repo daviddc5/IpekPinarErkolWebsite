@@ -29,8 +29,8 @@ export default function About() {
           viewport={{ once: false, margin: '-100px' }}
         >
           <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Meet the Team</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #1a3a4f, #3d2817, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#555' }}>Two dedicated artists committed to nurturing the next generation of performers</p>
+          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
+          <p className="text-lg" style={{ color: '#3a3a3a' }}>Two dedicated artists committed to nurturing the next generation of performers</p>
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-12">
@@ -56,6 +56,9 @@ export default function About() {
                   alt={member.name}
                   className="team-photo"
                   style={{ objectPosition: member.photoPosition }}
+                  loading="lazy"
+                  width="180"
+                  height="180"
                 />
                 <h3 className="font-display text-3xl mb-2" style={{ color: '#1a1a1a' }}>{member.name}</h3>
                 <p className="font-semibold mb-4" style={{ color: '#1a3a4f' }}>{member.role}</p>
