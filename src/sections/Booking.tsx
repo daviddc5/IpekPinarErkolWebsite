@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 
-const CAL_URL = 'https://cal.com/david-diaz-clifton-xgqiuf'
+const CAL_URL = 'https://www.cal.eu/stagevoicestudio'
 
 export default function Booking() {
   return (
