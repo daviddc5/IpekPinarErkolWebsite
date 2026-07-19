@@ -14,7 +14,7 @@ export default function About() {
       role: 'Performer & Singing Teacher',
       bio: 'London-based performer and singing teacher finishing her BA in Musical Theatre at Goldsmiths University of London. She has performed in chamber choirs, solo concerts, cabaret shows and university productions including Fame and Avenue Q. Alongside performing, Parnian is passionate about teaching and has experience working with students of all ages and levels, building confidence and technique. She also mentors students aspiring to attend drama schools.',
       photo: '/parnian.jpg',
-      photoPosition: 'center 30%',
+      photoPosition: 'center center',
     },
   ]
 
