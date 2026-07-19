@@ -8,14 +8,14 @@ export default function Services() {
       title: 'Singing Lessons',
       description:
         'Professional vocal coaching for all levels and genres, with a focus on technique and artistry.',
-      price: '£15/hr',
+      price: '£16/hr',
       features: ['Vocal Technique', 'Repertoire Building', 'Breath & Support', 'Performance Coaching'],
     },
     {
       title: 'Acting Coaching',
       description:
         'Develop your craft through scene work, character building and acting through song.',
-      price: '£15/hr',
+      price: '£16/hr',
       features: ['Acting Through Song', 'Scene Study', 'Monologue Work', 'Character Development'],
     },
     {
