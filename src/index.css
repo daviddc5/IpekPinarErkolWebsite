@@ -142,6 +142,8 @@ a:hover {
   font-size: 13px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  text-align: center;
+  min-width: 220px;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
@@ -155,10 +157,13 @@ a:hover {
   display: inline-block;
   border: 1px solid var(--on-dark-soft);
   color: var(--on-dark);
-  padding: 14px 42px;
+  padding: 15px 42px;
   font-size: 13px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  text-align: center;
+  min-width: 220px;
+  box-sizing: border-box;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 

@@ -11,7 +11,8 @@ const pillStyle = {
   padding: '22px 56px',
   fontSize: '16px',
   fontWeight: 400,
-  minWidth: '280px',
+  width: '100%',
+  maxWidth: '360px',
 } as const
 
 export default function Contact() {
