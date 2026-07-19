@@ -1,57 +1,72 @@
+const CAL_URL = 'https://www.cal.eu/stagevoicestudio'
+
 export default function Hero() {
   return (
-    <section
-      className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ backgroundColor: '#c0c0c0' }}
-    >
-      {/* Background gradient */}
-      <div
-        className="absolute inset-0"
-        style={{
-          backgroundImage:
-            'linear-gradient(to bottom, #d9d9d9, #c0c0c0, #a9a9a9)',
-        }}
+    <section id="hero" className="hero">
+      <img
+        src="/hero-theatre.png"
+        alt="Theatre auditorium with chandelier and blue stage curtain"
+        className="hero-image"
+        fetchPriority="high"
       />
+      <div className="hero-scrim" />
 
-      {/* Floating orbs – CSS only */}
-      <div className="orb orb-1" />
-      <div className="orb orb-2" />
-
-      <div className="container mx-auto px-4 z-10 text-center">
-        <h1
-          className="font-display text-6xl md:text-8xl font-bold text-gradient mb-6 leading-tight fade-in delay-1"
+      <div className="hero-inner">
+        {/* Star mark with wordmark inside */}
+        <div
+          className="star fade-in"
+          style={{
+            width: '120px',
+            height: '120px',
+            background: '#fff',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            filter: 'drop-shadow(0 10px 18px oklch(0.2 0.03 255 / 0.35))',
+            transform: 'rotate(-8deg)',
+            marginBottom: '34px',
+          }}
         >
-          StageVoice Studio
-        </h1>
+          <div
+            style={{
+              transform: 'rotate(8deg)',
+              textAlign: 'center',
+              fontFamily: 'var(--serif)',
+              color: 'var(--ink-heading)',
+              lineHeight: 1.05,
+            }}
+          >
+            <div style={{ fontSize: '15px', fontWeight: 600 }}>StageVoice</div>
+            <div style={{ fontSize: '13px', fontStyle: 'italic' }}>Studio</div>
+          </div>
+        </div>
 
-        <p
-          className="text-xl md:text-2xl mb-8 max-w-2xl mx-auto fade-in delay-2"
-          style={{ color: '#3a3a3a' }}
-        >
+        <h1 className="hero-title fade-in delay-1">StageVoice Studio</h1>
+
+        <div
+          className="fade-in delay-1"
+          style={{
+            width: '80px',
+            height: '1px',
+            background: 'oklch(0.9 0.02 250)',
+            margin: '26px 0',
+          }}
+        />
+
+        <p className="hero-sub fade-in delay-2">
           Vocal technique, acting performance and conservatoire audition preparation — London
         </p>
 
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center fade-in delay-3">
-          <a href="#booking" className="btn-primary" style={{ minWidth: '180px', textAlign: 'center' }}>Book a Session</a>
-          <a href="#services" className="btn-primary" style={{ minWidth: '180px', textAlign: 'center' }}>Explore Services</a>
-        </div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 bounce">
-          <svg
-            className="w-6 h-6"
-            style={{ color: '#999' }}
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M19 14l-7 7m0 0l-7-7m7 7V3"
-            />
-          </svg>
+        <div
+          className="fade-in delay-3"
+          style={{ display: 'flex', gap: '18px', flexWrap: 'wrap', justifyContent: 'center' }}
+        >
+          <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="btn-light">
+            Book a Session
+          </a>
+          <a href="#services" className="btn-outline-light">
+            Explore Services
+          </a>
         </div>
       </div>
     </section>

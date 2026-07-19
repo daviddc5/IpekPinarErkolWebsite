@@ -1,53 +1,73 @@
 import { motion } from 'framer-motion'
 
+const EMAIL = 'stagevoicestudio@outlook.com'
+const INSTAGRAM_URL = 'https://www.instagram.com/stagevoicestudio'
+
+const pillStyle = {
+  display: 'block',
+  background: 'var(--card)',
+  borderRadius: '16px',
+  boxShadow: 'var(--shadow-card-lg)',
+  padding: '22px 56px',
+  fontSize: '16px',
+  fontWeight: 400,
+  minWidth: '280px',
+} as const
+
 export default function Contact() {
   return (
-    <section id="contact" className="section" style={{ background: 'linear-gradient(to bottom, #c0c0c0, #d9d9d9, #c0c0c0)' }}>
-      <div className="container">
-        <motion.div
-          className="text-center mb-16"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, margin: '-100px' }}
+    <section id="contact" className="section" style={{ paddingBottom: '110px', textAlign: 'center' }}>
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        <div className="eyebrow">Contact</div>
+        <h2 className="section-title">Get in Touch</h2>
+        <p className="section-sub" style={{ margin: '0 0 56px' }}>
+          For lesson enquiries and availability, reach out below
+        </p>
+      </motion.div>
+
+      <motion.div
+        style={{ display: 'flex', flexDirection: 'column', gap: '20px', alignItems: 'center' }}
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.15 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        <motion.a
+          href={`mailto:${EMAIL}`}
+          style={pillStyle}
+          whileHover={{ y: -3 }}
+          whileTap={{ scale: 0.98 }}
         >
-          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Get in Touch</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#3a3a3a' }}>For lesson enquiries and availability, reach out below</p>
-        </motion.div>
+          {EMAIL}
+        </motion.a>
 
-        <motion.div
-          style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '1.5rem' }}
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, margin: '-100px' }}
+        <motion.a
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={pillStyle}
+          whileHover={{ y: -3 }}
+          whileTap={{ scale: 0.98 }}
         >
-          <motion.a
-            href="mailto:stagevoicestudio@outlook.com"
-            className="btn-primary"
-            style={{ width: '280px', textAlign: 'center', fontSize: '1.05rem', padding: '0.85rem 2.5rem' }}
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.97 }}
-          >
-            📧 stagevoicestudio@outlook.com
-          </motion.a>
+          DM us on Instagram
+        </motion.a>
 
-          <motion.a
-            href="https://instagram.com/stagevoicestudio"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ width: '280px', textAlign: 'center', fontSize: '1.05rem', padding: '0.85rem 2.5rem' }}
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.97 }}
-          >
-            📩 DM us on Instagram
-          </motion.a>
-
-          <p style={{ color: '#555', fontSize: '0.9rem', marginTop: '0.5rem' }}>📍 London, UK</p>
-        </motion.div>
-      </div>
+        <div
+          style={{
+            marginTop: '16px',
+            fontWeight: 300,
+            fontSize: '15px',
+            color: 'oklch(0.55 0.04 250)',
+          }}
+        >
+          London, UK
+        </div>
+      </motion.div>
     </section>
   )
 }

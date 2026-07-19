@@ -1,13 +1,16 @@
 import { motion } from 'framer-motion'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
+
+const BEHOLD_ID = 'MJRgYTbxeUvUCYptBg1d'
+const INSTAGRAM_URL = 'https://www.instagram.com/stagevoicestudio'
 
 export default function Gallery() {
   const [embedFailed, setEmbedFailed] = useState(false)
+  const embedRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      const el = document.querySelector('[data-behold-id]')
-      if (el && el.childElementCount === 0) {
+      if (embedRef.current && embedRef.current.childElementCount === 0) {
         setEmbedFailed(true)
       }
     }, 6000)
@@ -15,43 +18,69 @@ export default function Gallery() {
   }, [])
 
   return (
-    <section id="gallery" className="section" style={{ background: 'linear-gradient(to bottom, #c0c0c0, #d9d9d9)' }}>
-      <div className="container">
-        <motion.div
-          className="text-center mb-16"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, margin: '-100px' }}
-        >
-          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Follow Our Journey</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#3a3a3a' }}>See our latest sessions, performances and behind the scenes</p>
-        </motion.div>
+    <section id="gallery" className="section section-tint">
+      <motion.div
+        className="section-head"
+        style={{ marginBottom: '60px' }}
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        <div className="eyebrow">Instagram</div>
+        <h2 className="section-title">Follow Our Journey</h2>
+        <p className="section-sub">See our latest sessions, performances and behind the scenes</p>
+      </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: false, margin: '-100px' }}
+      <motion.div
+        className="instagram-embed"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.15 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        {embedFailed ? (
+          <div
+            style={{
+              background: 'var(--card)',
+              borderRadius: '18px',
+              boxShadow: 'var(--shadow-tile)',
+              padding: '56px 32px',
+              textAlign: 'center',
+            }}
+          >
+            <p
+              style={{
+                fontWeight: 300,
+                fontSize: '16px',
+                color: 'var(--ink-muted)',
+                margin: 0,
+              }}
+            >
+              Follow us on Instagram to see our latest work.
+            </p>
+          </div>
+        ) : (
+          <div ref={embedRef} data-behold-id={BEHOLD_ID} />
+        )}
+      </motion.div>
+
+      <div style={{ textAlign: 'center' }}>
+        <a
+          href={INSTAGRAM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            display: 'inline-block',
+            border: '1px solid var(--hairline)',
+            padding: '13px 38px',
+            fontSize: '12px',
+            letterSpacing: '0.16em',
+            textTransform: 'uppercase',
+          }}
         >
-          {embedFailed ? (
-            <div style={{ textAlign: 'center', padding: '3rem', color: '#3a3a3a' }}>
-              <p style={{ marginBottom: '1rem' }}>Follow us on Instagram to see our latest work.</p>
-              <a
-                href="https://instagram.com/stagevoicestudio"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-                style={{ display: 'inline-block' }}
-              >
-                @stagevoicestudio →
-              </a>
-            </div>
-          ) : (
-            <div data-behold-id="MJRgYTbxeUvUCYptBg1d"></div>
-          )}
-        </motion.div>
+          @stagevoicestudio
+        </a>
       </div>
     </section>
   )

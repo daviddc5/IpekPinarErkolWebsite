@@ -1,26 +1,26 @@
 import Navbar from './components/Navbar'
 import Hero from './sections/Hero'
-import About from './sections/About'
 import Services from './sections/Services'
-import Gallery from './sections/Gallery'
+import About from './sections/About'
 import Booking from './sections/Booking'
+import Gallery from './sections/Gallery'
 import Contact from './sections/Contact'
 import Footer from './components/Footer'
 
 function App() {
   return (
-    <div className="min-h-screen" style={{ backgroundColor: '#c0c0c0', color: '#1a1a1a' }}>
+    <>
       <Navbar />
-      <main className="pt-16">
+      <main>
         <Hero />
-        <About />
         <Services />
+        <About />
         <Booking />
         <Gallery />
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   )
 }
 

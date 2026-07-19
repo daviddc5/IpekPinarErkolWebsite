@@ -4,53 +4,73 @@ const CAL_URL = 'https://www.cal.eu/stagevoicestudio'
 
 export default function Booking() {
   return (
-    <section id="booking" className="section" style={{ background: 'linear-gradient(to bottom, #d9d9d9, #c0c0c0)' }}>
-      <div className="container">
-        <motion.div
-          className="text-center mb-16"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: false, margin: '-100px' }}
-        >
-          <h2 className="font-display text-5xl md:text-6xl mb-4" style={{ color: '#1a1a1a' }}>Book a Session</h2>
-          <div className="h-1 w-16 mx-auto mb-6" style={{ background: 'linear-gradient(135deg, #888, #1a1a1a, #c0c0c0)' }} />
-          <p className="text-lg" style={{ color: '#3a3a3a' }}>Choose a time that works for you — payments handled at checkout</p>
-        </motion.div>
+    <section id="booking" className="section" style={{ textAlign: 'center' }}>
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        <div className="eyebrow">Scheduling</div>
+        <h2 className="section-title">Book a Session</h2>
+        <p className="section-sub" style={{ margin: '0 0 60px' }}>
+          Choose a time that works for you — payments handled at checkout
+        </p>
+      </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          viewport={{ once: false, margin: '-100px' }}
-          style={{ maxWidth: '520px', margin: '0 auto', textAlign: 'center' }}
+      <motion.div
+        style={{
+          maxWidth: '640px',
+          margin: '0 auto',
+          background: 'var(--card)',
+          borderRadius: '24px',
+          padding: '72px 48px',
+          boxShadow: 'var(--shadow-feature)',
+        }}
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.15 }}
+        viewport={{ once: true, margin: '-100px' }}
+      >
+        <div
+          className="star"
+          style={{
+            width: '76px',
+            height: '76px',
+            background: 'var(--icon-bg)',
+            margin: '0 auto 30px',
+          }}
+        />
+
+        <h3
+          style={{
+            fontFamily: 'var(--serif)',
+            fontWeight: 700,
+            fontSize: '38px',
+            margin: '0 0 18px',
+            color: 'var(--ink-heading)',
+          }}
         >
-          <div style={{
-            background: 'linear-gradient(135deg, #b8b8b8, #a8a8a8)',
-            borderRadius: '1rem',
-            padding: '3.5rem 2.5rem',
-            boxShadow: '0 20px 60px rgba(0,0,0,0.15)',
-            border: '1px solid rgba(255,255,255,0.4)',
-          }}>
-            <div style={{ fontSize: '3.5rem', marginBottom: '1.25rem' }}>🗓️</div>
-            <h3 className="font-display" style={{ fontSize: '2rem', color: '#1a1a1a', marginBottom: '0.75rem' }}>Ready to Book?</h3>
-            <p style={{ color: '#444', marginBottom: '2rem', fontSize: '1rem', lineHeight: '1.6' }}>
-              Select your session type, pick a date and time, and complete payment — all in one place.
-            </p>
-            <motion.a
-              href={CAL_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-              style={{ display: 'inline-block', fontSize: '1.05rem', padding: '0.85rem 2.5rem' }}
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-            >
-              Open Booking Calendar →
-            </motion.a>
-          </div>
-        </motion.div>
-      </div>
+          Ready to Book?
+        </h3>
+
+        <p
+          style={{
+            fontWeight: 300,
+            fontSize: '16px',
+            lineHeight: 1.8,
+            color: 'var(--ink-muted)',
+            maxWidth: '440px',
+            margin: '0 auto 40px',
+          }}
+        >
+          Select your session type, pick a date and time, and complete payment — all in one place.
+        </p>
+
+        <a href={CAL_URL} target="_blank" rel="noopener noreferrer" className="btn-dark">
+          Open Booking Calendar →
+        </a>
+      </motion.div>
     </section>
   )
 }

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Poiret+One&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: oklch(0.9 0.008 250); }
+    a { color: oklch(0.45 0.06 252); }
+  </style>
+  <script src="./image-slot.js"></script>
+</helmet>
+
+<div style="font-family:'Jost',sans-serif; background: oklch(0.9 0.008 250); padding: 48px; width:100%; box-sizing:border-box;">
+  <div style="max-width:1240px; margin:0 auto 40px;">
+    <h1 style="font-family:'Cormorant Garamond', serif; font-weight:700; color: oklch(0.35 0.05 252); font-size:32px; margin:0 0 6px;">StageVoiceStudio — Instagram Posts</h1>
+    <p style="font-family:'Jost',sans-serif; color: oklch(0.5 0.03 250); font-size:14px; margin:0;">10 designs · 1080×1080 · torn-paper collage in white / silver / slate-blue. Drop real student photos into the marked frames.</p>
+  </div>
+
+  <div style="max-width:1240px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:30px;">
+
+    <!-- 1 · BRAND HERO -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; top:70px; left:60px; right:60px; height:150px; background:#fff; clip-path:polygon(0 0,100% 0,100% 74%,94% 80%,88% 72%,82% 82%,76% 73%,70% 83%,64% 74%,58% 84%,52% 74%,46% 84%,40% 73%,34% 83%,28% 73%,22% 82%,16% 73%,10% 82%,4% 73%,0 80%); box-shadow:0 16px 34px oklch(0.4 0.03 255/0.14);"></div>
+        <div style="position:absolute; top:250px; left:0; right:0; text-align:center;">
+          <div style="font-family:'Jost',sans-serif; letter-spacing:0.42em; font-size:26px; color:oklch(0.55 0.05 250); text-transform:uppercase;">Vocal &amp; Acting Studio</div>
+        </div>
+        <div style="position:absolute; top:330px; left:0; right:0; text-align:center; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:118px; line-height:1.02; color:oklch(0.7 0.012 250); text-shadow:3px 3px 5px oklch(0.32 0.04 255/0.3), -1.5px -1.5px 0 oklch(0.99 0 0/0.95);">
+          StageVoice<br/>Studio
+        </div>
+        <div style="position:absolute; top:640px; left:50%; transform:translateX(-50%); width:150px; height:2px; background:oklch(0.55 0.05 250);"></div>
+        <div style="position:absolute; top:690px; left:0; right:0; text-align:center; font-family:'Poiret One',sans-serif; font-size:38px; color:oklch(0.45 0.06 252);">Find Your Voice · Own Your Stage</div>
+        <div style="position:absolute; bottom:70px; left:50%; transform:translateX(-50%) rotate(-7deg); width:210px; height:210px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 12px 18px oklch(0.4 0.03 255/0.28));">
+          <div style="transform:rotate(7deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:30px; font-weight:600;">StageVoice</div>
+            <div style="font-size:24px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 · SERVICES over photo -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; top:0; right:0; width:430px; height:100%; overflow:hidden;">
+          <image-slot id="ig-services-photo" shape="rect" placeholder="Photo — student singing at mic" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; top:0; right:390px; width:120px; height:100%; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); clip-path:polygon(0 0,100% 0,74% 8%,100% 16%,73% 24%,100% 32%,74% 40%,100% 48%,73% 56%,100% 64%,74% 72%,100% 80%,73% 88%,100% 96%,74% 100%,0 100%);"></div>
+        <div style="position:absolute; top:150px; left:70px; width:560px; display:flex; flex-direction:column; gap:76px;">
+          <div style="font-family:'Poiret One',sans-serif; font-size:78px; line-height:0.95; color:transparent; -webkit-text-stroke:1.5px oklch(0.42 0.05 252); text-shadow:2px 2px 4px oklch(0.4 0.03 255/0.15);">Singing<br/>Lessons</div>
+          <div style="font-family:'Poiret One',sans-serif; font-size:60px; color:transparent; -webkit-text-stroke:1.3px oklch(0.42 0.05 252);">Acting Lessons</div>
+          <div style="font-family:'Poiret One',sans-serif; font-size:60px; color:transparent; -webkit-text-stroke:1.3px oklch(0.42 0.05 252);">Headshots</div>
+          <div style="font-family:'Poiret One',sans-serif; font-size:60px; line-height:0.95; color:transparent; -webkit-text-stroke:1.3px oklch(0.42 0.05 252);">Drama School<br/>Preparation</div>
+        </div>
+        <div style="position:absolute; top:64px; right:150px; width:150px; height:150px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 8px 14px oklch(0.4 0.03 255/0.3)); transform:rotate(-8deg);">
+          <div style="transform:rotate(8deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:22px; font-weight:600;">StageVoice</div>
+            <div style="font-size:17px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 · MEET OUR TEAM -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; top:80px; left:0; right:0; text-align:center; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:96px; color:oklch(0.7 0.012 250); text-shadow:3px 3px 5px oklch(0.32 0.04 255/0.3), -1.5px -1.5px 0 oklch(0.99 0 0/0.95);">Meet Our Team</div>
+        <div style="position:absolute; top:280px; left:80px; width:400px; height:560px; background:#fff; padding:16px; box-shadow:0 16px 34px oklch(0.4 0.03 255/0.18); transform:rotate(-2deg);">
+          <image-slot id="ig-team-1" shape="rect" placeholder="Headshot — coach 1" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; top:280px; right:80px; width:400px; height:560px; background:#fff; padding:16px; box-shadow:0 16px 34px oklch(0.4 0.03 255/0.18); transform:rotate(2deg);">
+          <image-slot id="ig-team-2" shape="rect" placeholder="Headshot — coach 2" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; bottom:70px; left:50%; transform:translateX(-50%) rotate(-6deg); width:170px; height:170px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 10px 16px oklch(0.4 0.03 255/0.3));">
+          <div style="transform:rotate(6deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:25px; font-weight:600;">StageVoice</div>
+            <div style="font-size:19px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 · WHAT IS BELTING (educational) -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; top:70px; left:60px; right:60px; text-align:center; font-family:'Cormorant Garamond',serif; font-weight:700; font-size:104px; line-height:0.98; color:oklch(0.56 0.1 38); text-shadow:2px 2px 3px oklch(0.3 0.05 40/0.35), -1px -1px 0 oklch(0.99 0 0/0.9);">WHAT IS<br/>BELTING?</div>
+        <div style="position:absolute; top:340px; left:0; right:0; text-align:center; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:46px; color:oklch(0.45 0.06 252);">And how to do it safely</div>
+        <div style="position:absolute; top:420px; left:110px; right:110px; text-align:center; font-family:'Jost',sans-serif; font-weight:300; font-size:34px; line-height:1.4; color:oklch(0.5 0.04 250);">Swipe to learn the secret to powerful high notes — without straining your voice.</div>
+        <div style="position:absolute; bottom:80px; left:130px; right:130px; height:360px; background:#fff; padding:18px; box-shadow:0 16px 34px oklch(0.4 0.03 255/0.18); transform:rotate(-1.5deg);">
+          <image-slot id="ig-belting-photo" shape="rect" placeholder="Photo — powerful performance / singer belting" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; top:60px; right:80px; width:130px; height:130px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 8px 14px oklch(0.4 0.03 255/0.3)); transform:rotate(9deg);">
+          <div style="transform:rotate(-9deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:19px; font-weight:600;">StageVoice</div>
+            <div style="font-size:15px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 · QUOTE CARD -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); display:flex; flex-direction:column; align-items:center; justify-content:center; box-sizing:border-box; padding:0 120px;">
+        <div style="font-family:'Cormorant Garamond',serif; font-size:150px; color:oklch(0.72 0.03 250); line-height:0.5; height:80px;">“</div>
+        <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:600; font-size:78px; line-height:1.35; text-align:center; color:oklch(0.4 0.05 252);">Every voice has a story worth telling on stage.</div>
+        <div style="width:150px; height:2px; background:oklch(0.55 0.05 250); margin:56px 0 30px;"></div>
+        <div style="font-family:'Jost',sans-serif; letter-spacing:0.35em; font-size:24px; text-transform:uppercase; color:oklch(0.55 0.05 250);">StageVoiceStudio</div>
+      </div>
+    </div>
+
+    <!-- 6 · FEMALE STUDENT SPOTLIGHT -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; inset:70px; background:#fff; padding:20px; box-shadow:0 20px 40px oklch(0.4 0.03 255/0.2);">
+          <image-slot id="ig-portrait-female" shape="rect" placeholder="Photo — female student singing" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; left:0; right:0; bottom:110px; text-align:center;">
+          <div style="display:inline-block; background:oklch(0.98 0.004 250); padding:14px 46px; box-shadow:0 8px 20px oklch(0.4 0.03 255/0.22);">
+            <div style="font-family:'Jost',sans-serif; letter-spacing:0.32em; font-size:20px; text-transform:uppercase; color:oklch(0.55 0.05 250); margin-bottom:8px;">Student Spotlight</div>
+            <div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:52px; color:oklch(0.4 0.05 252);">Finding Her Voice</div>
+          </div>
+        </div>
+        <div style="position:absolute; top:40px; right:40px; width:150px; height:150px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 10px 16px oklch(0.4 0.03 255/0.35)); transform:rotate(-10deg); z-index:2;">
+          <div style="transform:rotate(10deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:22px; font-weight:600;">StageVoice</div>
+            <div style="font-size:17px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 · MALE STUDENT SPOTLIGHT -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; inset:70px; background:#fff; padding:20px; box-shadow:0 20px 40px oklch(0.4 0.03 255/0.2);">
+          <image-slot id="ig-portrait-male" shape="rect" placeholder="Photo — male student singing" style="width:100%; height:100%;"></image-slot>
+        </div>
+        <div style="position:absolute; left:0; right:0; bottom:110px; text-align:center;">
+          <div style="display:inline-block; background:oklch(0.98 0.004 250); padding:14px 46px; box-shadow:0 8px 20px oklch(0.4 0.03 255/0.22);">
+            <div style="font-family:'Jost',sans-serif; letter-spacing:0.32em; font-size:20px; text-transform:uppercase; color:oklch(0.55 0.05 250); margin-bottom:8px;">Student Spotlight</div>
+            <div style="font-family:'Cormorant Garamond',serif; font-weight:600; font-size:52px; color:oklch(0.4 0.05 252);">Owning the Stage</div>
+          </div>
+        </div>
+        <div style="position:absolute; top:40px; right:40px; width:150px; height:150px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 10px 16px oklch(0.4 0.03 255/0.35)); transform:rotate(-10deg); z-index:2;">
+          <div style="transform:rotate(10deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:22px; font-weight:600;">StageVoice</div>
+            <div style="font-size:17px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 · NOW BOOKING / CTA -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 100px;">
+        <div style="font-family:'Jost',sans-serif; letter-spacing:0.4em; font-size:26px; text-transform:uppercase; color:oklch(0.55 0.05 250); margin-bottom:26px;">Now Booking</div>
+        <div style="font-family:'Cormorant Garamond',serif; font-weight:700; font-size:96px; line-height:1; text-align:center; color:oklch(0.7 0.012 250); text-shadow:3px 3px 5px oklch(0.32 0.04 255/0.3), -1.5px -1.5px 0 oklch(0.99 0 0/0.95); margin-bottom:44px;">Autumn<br/>Lessons</div>
+        <div style="display:flex; flex-direction:column; gap:26px; align-items:center; font-family:'Poiret One',sans-serif; font-size:40px; color:oklch(0.45 0.06 252);">
+          <div>Private Singing</div>
+          <div>Acting &amp; Audition Prep</div>
+          <div>Drama School Preparation</div>
+        </div>
+        <div style="margin-top:56px; font-family:'Jost',sans-serif; font-size:30px; color:oklch(0.5 0.04 250);">@stagevoicestudio · stagevoicestudio.co.uk</div>
+      </div>
+    </div>
+
+    <!-- 9 · TIP CARD -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box; padding:90px 90px 0;">
+        <div style="font-family:'Cormorant Garamond',serif; font-weight:700; font-size:88px; line-height:1; color:oklch(0.7 0.012 250); text-shadow:3px 3px 5px oklch(0.32 0.04 255/0.3), -1.5px -1.5px 0 oklch(0.99 0 0/0.95); margin-bottom:16px;">3 Warm-Ups</div>
+        <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:44px; color:oklch(0.45 0.06 252); margin-bottom:70px;">Before every rehearsal</div>
+        <div style="display:flex; flex-direction:column; gap:52px;">
+          <div style="display:flex; align-items:center; gap:34px;">
+            <div style="font-family:'Cormorant Garamond',serif; font-size:80px; font-weight:600; color:oklch(0.62 0.06 250); width:70px;">1</div>
+            <div style="font-family:'Jost',sans-serif; font-weight:400; font-size:40px; color:oklch(0.42 0.05 252);">Lip trills to release tension</div>
+          </div>
+          <div style="height:1px; background:oklch(0.8 0.02 250);"></div>
+          <div style="display:flex; align-items:center; gap:34px;">
+            <div style="font-family:'Cormorant Garamond',serif; font-size:80px; font-weight:600; color:oklch(0.62 0.06 250); width:70px;">2</div>
+            <div style="font-family:'Jost',sans-serif; font-weight:400; font-size:40px; color:oklch(0.42 0.05 252);">Humming scales, low to high</div>
+          </div>
+          <div style="height:1px; background:oklch(0.8 0.02 250);"></div>
+          <div style="display:flex; align-items:center; gap:34px;">
+            <div style="font-family:'Cormorant Garamond',serif; font-size:80px; font-weight:600; color:oklch(0.62 0.06 250); width:70px;">3</div>
+            <div style="font-family:'Jost',sans-serif; font-weight:400; font-size:40px; color:oklch(0.42 0.05 252);">Breath support on a slow ‘ss’</div>
+          </div>
+        </div>
+        <div style="position:absolute; bottom:60px; right:70px; width:140px; height:140px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 8px 14px oklch(0.4 0.03 255/0.3)); transform:rotate(-8deg);">
+          <div style="transform:rotate(8deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:20px; font-weight:600;">StageVoice</div>
+            <div style="font-size:16px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 · TESTIMONIAL -->
+    <div style="width:100%; aspect-ratio:1/1; overflow:hidden; position:relative; box-shadow:0 10px 34px oklch(0.4 0.03 255/0.22);">
+      <div style="width:1080px; height:1080px; transform-origin:top left; transform:scale(0.3148); position:relative; background:linear-gradient(160deg, oklch(0.98 0.004 250), oklch(0.9 0.01 250)); box-sizing:border-box;">
+        <div style="position:absolute; top:90px; left:0; right:0; text-align:center; font-family:'Jost',sans-serif; letter-spacing:0.35em; font-size:24px; text-transform:uppercase; color:oklch(0.55 0.05 250);">Kind Words</div>
+        <div style="position:absolute; top:200px; left:110px; right:110px; bottom:300px; background:#fff; box-shadow:0 20px 40px oklch(0.4 0.03 255/0.18); display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 90px; transform:rotate(-1deg);">
+          <div style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:60px; line-height:1.4; text-align:center; color:oklch(0.4 0.05 252);">“I found the confidence to walk onto that stage — and my voice to fill it.”</div>
+          <div style="margin-top:44px; font-family:'Jost',sans-serif; letter-spacing:0.2em; font-size:24px; text-transform:uppercase; color:oklch(0.58 0.05 250);">— Studio Student</div>
+        </div>
+        <div style="position:absolute; bottom:80px; left:50%; transform:translateX(-50%) rotate(-6deg); width:180px; height:180px; background:#fff; clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%); display:flex; align-items:center; justify-content:center; filter:drop-shadow(0 12px 18px oklch(0.4 0.03 255/0.3));">
+          <div style="transform:rotate(6deg); text-align:center; font-family:'Cormorant Garamond',serif; color:oklch(0.4 0.05 252); line-height:1;">
+            <div style="font-size:26px; font-weight:600;">StageVoice</div>
+            <div style="font-size:20px; font-style:italic;">Studio</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</x-dc>
+</body>
+</html>
