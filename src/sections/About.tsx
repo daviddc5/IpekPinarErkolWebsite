@@ -5,14 +5,14 @@ export default function About() {
     {
       name: 'Ipek Pinar Erkol',
       role: 'Performer & Vocal Coach',
-      bio: 'London-based performer currently completing her BA in Musical Theatre at Goldsmiths University of London, where she has performed in productions including Avenue Q as Lucy. Ipek has undertaken opera training at Istanbul State Conservatory and completed Intensive Dance Training with Runway House. Her performance experience includes cabaret productions, a featured singing appearance at Istanbul Youth Biennale, and screen work as a supporting artist in the film A Year In London.',
+      bio: 'London-based performer and Goldsmiths University of London graduate in Musical Theatre, where she performed in productions including Avenue Q as Lucy. Ipek has undertaken opera training at Istanbul State Conservatory and completed Intensive Dance Training with Runway House. Her performance experience includes cabaret productions, a featured singing appearance at Istanbul Youth Biennale, and screen work as a supporting artist in the film A Year In London.',
       photo: '/ipek.jpg',
       photoPosition: 'center 20%',
     },
     {
       name: 'Parnian Tassaodi',
       role: 'Performer & Singing Teacher',
-      bio: 'London-based performer and singing teacher finishing her BA in Musical Theatre at Goldsmiths University of London. She has performed in chamber choirs, solo concerts, cabaret shows and university productions including Fame and Avenue Q. Alongside performing, Parnian is passionate about teaching and has experience working with students of all ages and levels, building confidence and technique. She also mentors students aspiring to attend drama schools.',
+      bio: 'London-based performer, singing teacher, and Goldsmiths University of London graduate in Musical Theatre. She has performed in chamber choirs, solo concerts, cabaret shows and university productions including Fame and Avenue Q. Alongside performing, Parnian is passionate about teaching and has experience working with students of all ages and levels, building confidence and technique. She also mentors students aspiring to attend drama schools.',
       photo: '/parnian.jpg',
       photoPosition: 'center center',
     },
