@@ -1,6 +1,6 @@
 # StageVoice Studio
 
-Source code for **[stagevoicestudio.com](https://stagevoicestudio.com)**, the website for StageVoice Studio: vocal coaching, acting coaching and headshots in London, run by Ipek Pinar Erkol and Parnian Tassaodi.
+Source code for **[stagevoicestudio.co.uk](https://www.stagevoicestudio.co.uk/)**, the website for StageVoice Studio: vocal coaching, acting coaching and headshots in London, run by Ipek Pinar Erkol and Parnian Tassaodi.
 
 It is a single-page site built with React, TypeScript and Vite, with animations from Framer Motion.
 
@@ -77,7 +77,7 @@ When you change prices, also update the "from £…/hr" wording in the meta desc
 
 ## Deployment
 
-The live site is **[stagevoicestudio.com](https://stagevoicestudio.com)** and is deployed from the `main` branch. Changes pushed to `main` go live after the host rebuilds the site.
+The live site is **[stagevoicestudio.co.uk](https://www.stagevoicestudio.co.uk/)** and is deployed from the `main` branch. Changes pushed to `main` go live after the host rebuilds the site.
 
 Build settings for the host:
 
